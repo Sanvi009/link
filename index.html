@@ -1,10 +1,261 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <script>
-        window.location.replace("https://www.effectivecpmnetwork.com/esrgiprht?key=c9a30511d72463b8aedc3dede430b13b");
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>simple text page · white</title>
+  <!-- No unnecessary pages, just a clean white text page -->
+  <style>
+    /* Global reset & smooth base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: white;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      margin: 0;
+      line-height: 1.5;
+      color: #1a1a1a;
+    }
+
+    /* Simple, elegant container – pure white background */
+    .text-page {
+      max-width: 680px;
+      width: 100%;
+      background: white;
+      padding: 2rem 2rem 2.5rem;
+      border-radius: 0;          /* clean, sharp, minimal */
+      box-shadow: none;         /* truly white page, subtle shadow only if you want depth – keeping it flat */
+      transition: all 0.2s ease;
+    }
+
+    /* subtle separation line for visual structure, still minimal */
+    .text-page hr {
+      border: 0;
+      height: 1px;
+      background: #e0e0e0;
+      margin: 1.8rem 0 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      letter-spacing: -0.5px;
+      margin-bottom: 1.2rem;
+      color: #0a0a0a;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 1.15rem;
+      font-weight: 400;
+      color: #2c2c2c;
+      margin-bottom: 1.3rem;
+    }
+
+    .text-muted {
+      color: #4a4a4a;
+      font-size: 1rem;
+      margin-top: 0.2rem;
+    }
+
+    /* simple interactive element – purely text-based */
+    .js-message {
+      margin-top: 1.5rem;
+      font-style: italic;
+      background: #f9f9f9;
+      padding: 0.8rem 1.2rem;
+      border-left: 3px solid #b0b0b0;
+      color: #1e1e1e;
+      border-radius: 0 4px 4px 0;
+      font-size: 1rem;
+      transition: background 0.2s;
+      word-break: break-word;
+    }
+
+    button {
+      background: none;
+      border: 1px solid #aaa;
+      background: white;
+      padding: 0.6rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 450;
+      color: #1a1a1a;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-top: 0.5rem;
+      background: white;
+      letter-spacing: 0.2px;
+      display: inline-block;
+    }
+
+    button:hover {
+      background: #f0f0f0;
+      border-color: #707070;
+    }
+
+    button:active {
+      background: #e4e4e4;
+    }
+
+    /* focus visible for accessibility */
+    button:focus-visible {
+      outline: 2px solid #3b3b3b;
+      outline-offset: 2px;
+    }
+
+    /* small footer note */
+    .footnote {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #5c5c5c;
+      border-top: 1px solid #eaeaea;
+      padding-top: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    /* ensure everything remains white and clean on any screen */
+    @media (max-width: 500px) {
+      body {
+        padding: 1rem;
+      }
+      .text-page {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
 </head>
 <body>
+  <main class="text-page">
+    <!-- Pure text content – no images, just typography -->
+    <h1>a simple text page</h1>
+    <p>
+      This is a white page built with only essential elements. No clutter, no extra pages — just clean text,
+      soft typography, and a touch of interaction.
+    </p>
+    <p>
+      You can read, focus, and enjoy the simplicity. White space gives clarity.
+      The background is pure white, and every element respects that.
+    </p>
+    
+    <hr>
+
+    <!-- Dynamic text area: updated by JavaScript, but starts with a friendly message -->
+    <div id="dynamicTextDisplay" class="js-message">
+      ✦ waiting for your click · the text will change here ✦
+    </div>
+
+    <!-- Button to trigger JS interaction – no navigation, stays on same page -->
+    <button id="simpleActionButton" type="button">
+      change text ✧
+    </button>
+
+    <div class="footnote">
+      <span>📄 single white page</span>
+      <span class="text-muted">html · css · js</span>
+    </div>
+  </main>
+
+  <!-- Minimal JavaScript: only for the text interaction, no external dependencies -->
+  <script>
+    (function() {
+      'use strict';
+
+      // Elements
+      const displayEl = document.getElementById('dynamicTextDisplay');
+      const actionButton = document.getElementById('simpleActionButton');
+
+      // A collection of simple, positive text phrases – all safe, clean content
+      const textVariations = [
+        "🌿 simplicity is the ultimate sophistication.",
+        "📖 reading on a white page feels calm and clear.",
+        "✨ minimal design lets the message breathe.",
+        "☁️ white space is not empty — it’s intentional.",
+        "🕊️ focus on what matters. pure text, pure thought.",
+        "🌸 this page stays white, no distractions.",
+        "✧ clean typography enhances understanding.",
+        "🌞 light background, gentle words.",
+        "📎 one page. no extra tabs. just this.",
+        "🪶 less, but better. (dieter rams spirit)"
+      ];
+
+      // Keep track of the last index to avoid immediate repetition (optional)
+      let lastIndex = -1;
+
+      /**
+       * Returns a random index from the array, different from lastIndex if possible.
+       * If array has only one item, it returns that.
+       */
+      function getRandomIndex(arrLength, previousIndex) {
+        if (arrLength === 0) return 0;
+        if (arrLength === 1) return 0;
+        
+        let newIndex = Math.floor(Math.random() * arrLength);
+        // Avoid repeating the same text consecutively (if more than 1 option)
+        if (arrLength > 1 && newIndex === previousIndex) {
+          // shift by one (with wrap) to get a different index
+          newIndex = (newIndex + 1) % arrLength;
+        }
+        return newIndex;
+      }
+
+      /**
+       * Update the display with a new random text variation.
+       */
+      function updateTextDisplay() {
+        if (!displayEl) return;
+        
+        const currentIndex = getRandomIndex(textVariations.length, lastIndex);
+        const selectedText = textVariations[currentIndex];
+        
+        // Update the DOM
+        displayEl.textContent = selectedText;
+        
+        // Store the index to avoid immediate repeat
+        lastIndex = currentIndex;
+      }
+
+      /**
+       * Initialize event listener and set an initial random text on page load
+       * to make it feel alive (but still subtle).
+       */
+      function init() {
+        if (!displayEl || !actionButton) {
+          console.warn('Required elements not found.');
+          return;
+        }
+
+        // Set a first random text on page load (different from placeholder)
+        // We'll call update to replace the initial static placeholder message
+        updateTextDisplay();
+
+        // Attach click handler to the button
+        actionButton.addEventListener('click', updateTextDisplay);
+
+        // Optional: keyboard accessibility (Enter/Space on button works natively)
+        // Also allow double-click on the text display itself to refresh? 
+        // For simplicity, only button triggers change. (keeps it predictable)
+      }
+
+      // Run initialization after DOM is ready
+      window.addEventListener('DOMContentLoaded', init);
+    })();
+  </script>
 </body>
 </html>
